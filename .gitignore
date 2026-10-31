@@ -118,3 +118,13 @@ __pycache__/
 # ...e per sicurezza, detto due volte: la chiave vera e gli id delle voci non entrano MAI
 /tools/voices/*_key.txt
 /tools/voices/voices.json
+
+# Portable installer sources and cross-platform synthetic tests
+!/installer/*.py
+!/installer/*.md
+!/installer/*.sh
+!/installer/tests/
+!/installer/tests/*.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/installers.yml

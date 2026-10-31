@@ -46,6 +46,17 @@ Then start the game, load or begin a game, open the console (**T**, delete `Say`
 `exec unatcostart.txt` (original game) or `unatcostart` (Revision). Details, the jump menu and
 manual installation: [PLAY.md](PLAY.md).
 
+**Installer repair preview 0.1.1:** download the matching Original or Revision EXE from
+[the release](https://github.com/Gabby16Bitbox/unatco-continues/releases/tag/v0.1.1).
+It repairs the mod's map/package paths, lets you choose the INIs actually used by your
+launcher (including Kentie's Documents profile), and makes Home execute the scene-menu
+file directly. Load a save or begin a game before using `exec unatcostart.txt`.
+Map and story content is unchanged from 0.1.0. This installer repair has not yet been
+confirmed against every report of the start command doing nothing.
+
+Wine/Bottles and optional Linux installer sources: [compatibility notes](installer/LINUX.md).
+The EXEs no longer require PowerShell or .NET. Linux gameplay remains unverified.
+
 Windows may say *"Windows protected your PC"*: the installers are not signed. Click
 *More info*, then *Run anyway*.
 

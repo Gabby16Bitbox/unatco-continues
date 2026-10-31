@@ -110,3 +110,25 @@ Hong Kong opening (the Harbourline rooftop, the butcher's of Wan Chai Street) an
    two little files in `Deus Ex\System` turn them on for a moment and off again.
 
 Uninstall: delete `Deus Ex\UnatcoMaps` and put back the two `.bak_unatco` files.
+
+## Installer repair preview 0.1.1
+
+Close the game and run the matching installer from [release 0.1.1](https://github.com/Gabby16Bitbox/unatco-continues/releases/tag/v0.1.1).
+Choose your game folder and **the folder containing the INIs your launcher uses**.
+For Original this is normally `Deus Ex/System`; Kentie/Deus Exe can instead use
+`Documents/Deus Ex/System`. The installer shows the selected paths and writes a log.
+Keep your custom key bindings; Home is only assigned if free or already assigned to the mod.
+
+Load a save or begin a game, then use `exec unatcostart.txt`. If it still does nothing,
+try `exec unatco.txt` for the scene menu and report the console output, the installer's
+log, and the game's latest `DeusEx.log`. Repeating an accepted console command alone
+does not identify whether its text file, package search paths or campaign startup failed.
+This release repairs installation; maps, packages and story are the 0.1.0 content.
+
+## Linux: Wine, Bottles and Proton
+
+The portable **0.1.1 compatibility preview** replaces the installer's PowerShell step. It provides a Windows/Wine EXE with a private 32-bit interpreter and a native Linux ZIP requiring Python 3.9+. The game continues to run through Wine/Proton.
+
+Use the installer in the same bottle/prefix as the game, and select the INI folder used by your launcher. In Original, after loading a save or beginning a game, use `exec unatcostart.txt`; `exec unatco.txt` opens the menu. Existing 0.1.0 EXEs are not converted retroactively. Linux gameplay verification is pending.
+
+Installation, repair, uninstall and rebuilding: [installer/LINUX.md](installer/LINUX.md).
